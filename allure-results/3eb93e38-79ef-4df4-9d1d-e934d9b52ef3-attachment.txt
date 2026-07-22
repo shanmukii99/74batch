@@ -1,0 +1,4 @@
+Constructor executed
+App opened
+Login completed
+Logout completed

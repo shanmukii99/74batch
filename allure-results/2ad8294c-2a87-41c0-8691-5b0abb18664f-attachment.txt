@@ -1,0 +1,5 @@
+Constructor executed
+App opened
+Login completed
+First name & Last name added successfully
+Logout completed
