@@ -11,4 +11,5 @@ test("@Regression-TC002_Addemployee" , async ({page}) => {
     await obj.addNewEmployee();
     await obj.waitStatement();
     await obj.logout();
+    console.log("Executing from Github actions");
 });
